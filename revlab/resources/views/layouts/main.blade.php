@@ -22,6 +22,7 @@
                 <a href="{{ route('home') }}" class="hover:text-orange-400 transition-colors">Home</a>
                 <a href="{{ route('cars.index') }}" class="hover:text-orange-400 transition-colors">The Vault</a>
                 <a href="{{ route('posts.index') }}" class="hover:text-orange-400 transition-colors">Forum</a>
+                <a href="{{ route('spotify.index') }}" class="hover:text-orange-400 transition-colors">RevLab Radio</a>
 
                 @auth
                     <a href="{{ route('users.me') }}" class="hover:text-orange-400 transition-colors">Profile</a>

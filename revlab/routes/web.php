@@ -8,6 +8,7 @@ use App\Http\Controllers\PostController;
 use App\Http\Controllers\CommentController;
 use App\Models\User;
 use App\Http\Controllers\BookmarkController;
+use App\Http\Controllers\SpotifyAPIController;
 
 Route::get('/', function () {
         return view('welcome');})->name('home');
@@ -48,5 +49,7 @@ Route::middleware('auth')->group(function () {
 });
 
 Route::get('/posts/{id}', [PostController::class, 'show'])->name('posts.show');
+
+Route::get('/spotify', [SpotifyAPIController::class, 'index'])->name('spotify.index');
 
 require __DIR__.'/auth.php';
