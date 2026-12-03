@@ -10,7 +10,6 @@
             ← Back to Vault
         </a>
 
-        {{-- Polymorphic Bookmark Button --}}
         @auth
             @php
                 $isBookmarked = $carModel->bookmarks()
@@ -101,7 +100,6 @@
                 </div>
             </div>
 
-            {{-- Detailed Technical Dossier --}}
             <dl class="divide-y divide-[#2b2320] border-t border-b border-[#2b2320] font-mono text-xs">
                 @if (!empty($carModel->year))
                     <div class="py-3 flex justify-between gap-4">

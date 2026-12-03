@@ -439,13 +439,13 @@
                             repliesCount.textContent = `Replies (${data.comments_count})`;
                         }
 
-                        textarea.value = '';
-                    } catch (err) {
-                        errorEl.textContent = err.message || 'Something went wrong while posting your reply.';
-                        errorEl.classList.remove('hidden');
-                    } finally {
-                        submitBtn.disabled = false;
-                    }
+            textarea.value = '';
+            } catch (err) {
+                errorEl.textContent = 'Something went wrong while posting your reply.';
+                errorEl.classList.remove('hidden');
+            } finally {
+                submitBtn.disabled = false;
+            }
                 });
             });
         </script>

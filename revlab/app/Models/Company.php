@@ -1,3 +1,4 @@
+
 <?php
 
 namespace App\Models;
@@ -10,6 +11,10 @@ class Company extends Model
 {
     /** @use HasFactory<CompanyFactory> */
     use HasFactory;
+
+    protected $fillable = [
+        'name',
+    ];
 
         public function carModels()
     {
