@@ -1,7 +1,7 @@
 
 @extends('layouts.main')
 
-@section('title', 'Revlab Radio')
+@section('title', 'revlab radio (fh3 radio actually)')
 
 @section('content')
 

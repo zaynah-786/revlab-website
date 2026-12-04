@@ -1,6 +1,6 @@
 @extends('layouts.main')
 
-@section('title', 'Hypercar Vault')
+@section('title', 'the vault')
 
 @section('content')
     <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-[#2b2320]">

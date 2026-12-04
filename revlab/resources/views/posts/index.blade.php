@@ -1,6 +1,6 @@
 @extends('layouts.main')
 
-@section('title', 'Forum')
+@section('title', 'forum')
 
 @section('content')
     <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#2b2320]">

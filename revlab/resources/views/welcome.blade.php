@@ -1,12 +1,12 @@
 @extends('layouts.main')
 
-@section('title', 'The Paddock')
+@section('title', 'the paddock')
 
 @section('content')
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end pb-12 border-b border-[#2b2320]">
         <div class="lg:col-span-8">
             <h2 class="font-display text-4xl sm:text-6xl font-bold tracking-tight text-[#f5efe9] leading-[1.05]">
-                Music, specs and questions, <span class="italic text-orange-400">all here in one place.</span>
+                specs, music and discussions, <span class="italic text-orange-400">all here in one place.</span>
             </h2>
         </div>
 
